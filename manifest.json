@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Tab URL Exporter",
+  "version": "1.0.0",
+  "description": "Export all open tab URLs",
+  
+  "permissions": [
+    "tabs",
+    "downloads",
+    "storage",
+    "identity"
+  ],
+  
+  "host_permissions": [
+    "https://api.github.com/*"
+  ],
+  
+  "oauth2": {
+    "client_id": "YOUR_GITHUB_CLIENT_ID",
+    "scopes": ["gist"]
+  },
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}
